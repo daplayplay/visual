@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "visuals",
+  "version": "${version}",
+  "name": "Visuals",
+  "description": "Modern client-side visuals mod for Minecraft 1.21.11 (View Model, Sky, Glint, Particles, World, HUD, Profiles, Color Editor).",
+  "authors": ["VisualsTeam"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.visuals.VisualsClient"
+    ]
+  },
+  "mixins": [
+    "visuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
